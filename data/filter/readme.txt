@@ -1,0 +1,4 @@
+对完整的数据进行了过滤，删除了performance太差的数据行
+也就是说现在的模型版本都是可用的版本
+
+model_params和model_FLOPS字段的单位是MB和GFLOPS

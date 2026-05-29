@@ -1,0 +1,4 @@
+03_room_layout 没有测试准确率只有损失
+现在这个数据的performance是使用2-test_loss
+
+model_params和model_FLOPS字段的单位是MB和GFLOPS
