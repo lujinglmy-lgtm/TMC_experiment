@@ -1,0 +1,112 @@
+{
+  "experiments": [
+    {
+      "algorithm": "CDRA",
+      "scene": "small",
+      "flow_length": 4,
+      "flow_type_num": 10,
+      "steps": 200,
+      "add_instance_num": [0, 0],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "CDRA",
+      "scene": "medium",
+      "flow_length": 6,
+      "flow_type_num": 30,
+      "steps": 50,
+      "add_instance_num": [260, 130],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "CDRA",
+      "scene": "large",
+      "flow_length": 8,
+      "flow_type_num": 50,
+      "steps": 100,
+      "add_instance_num": [0, 0],
+      "add_instance_step": 20
+    },
+    {
+      "algorithm": "MDSGA",
+      "scene": "small",
+      "flow_length": 4,
+      "flow_type_num": 10,
+      "steps": 200,
+      "add_instance_num": [0, 0],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "MDSGA",
+      "scene": "medium",
+      "flow_length": 6,
+      "flow_type_num": 30,
+      "steps": 10,
+      "add_instance_num": [800, 400],
+      "add_instance_step": 20
+    },
+    {
+      "algorithm": "MDSGA",
+      "scene": "large",
+      "flow_length": 8,
+      "flow_type_num": 50,
+      "steps": 20,
+      "add_instance_num": [2000, 1000],
+      "add_instance_step": 50
+    },
+    {
+      "algorithm": "GRLS",
+      "scene": "small",
+      "flow_length": 4,
+      "flow_type_num": 10,
+      "steps": 10,
+      "add_instance_num": [100, 50],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "GRLS",
+      "scene": "medium",
+      "flow_length": 6,
+      "flow_type_num": 30,
+      "steps": 50,
+      "add_instance_num": [220, 110],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "GRLS",
+      "scene": "large",
+      "flow_length": 8,
+      "flow_type_num": 50,
+      "steps": 50,
+      "add_instance_num": [500, 250],
+      "add_instance_step": 20
+    },
+    {
+      "algorithm": "CDS",
+      "scene": "small",
+      "flow_length": 4,
+      "flow_type_num": 10,
+      "steps": 20,
+      "add_instance_num": [140, 70],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "CDS",
+      "scene": "medium",
+      "flow_length": 6,
+      "flow_type_num": 30,
+      "steps": 70,
+      "add_instance_num": [420, 210],
+      "add_instance_step": 2
+    },
+    {
+      "algorithm": "CDS",
+      "scene": "large",
+      "flow_length": 8,
+      "flow_type_num": 50,
+      "steps": 100,
+      "add_instance_num": [0, 0],
+      "add_instance_step": 20
+    }
+  ]
+}
